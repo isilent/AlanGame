@@ -22,3 +22,13 @@ Games live under `src/games`. Each game exposes a `GameModule` with:
 - `manifest` for lobby metadata
 - `mount(container, api)` for starting Phaser inside the game page
 - `unmount()` for cleanup when leaving the game
+
+## Tetris Controls
+
+- `Left` / `Right`: move
+- `Down`: soft drop
+- `Up` / `X`: rotate
+- `Space`: hard drop
+- `P`: pause or resume
+- `R`: restart
+- `Esc`: return to lobby

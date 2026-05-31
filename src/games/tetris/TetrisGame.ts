@@ -1,7 +1,7 @@
 import type { GameApi, GameModule } from "@shared/game";
 import Phaser from "phaser";
 import { tetrisManifest } from "./manifest";
-import { DemoScene } from "./scenes/DemoScene";
+import { TetrisScene } from "./scenes/TetrisScene";
 
 let phaserGame: Phaser.Game | null = null;
 
@@ -15,7 +15,7 @@ export const tetrisGame: GameModule = {
       width: 960,
       height: 640,
       backgroundColor: "#101828",
-      scene: [DemoScene],
+      scene: [TetrisScene],
       scale: {
         mode: Phaser.Scale.FIT,
         autoCenter: Phaser.Scale.CENTER_BOTH

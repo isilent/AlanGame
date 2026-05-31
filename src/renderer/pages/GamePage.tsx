@@ -75,6 +75,21 @@ export function GamePage({ game, onBack }: GamePageProps) {
     };
   }, [api, game]);
 
+  useEffect(() => {
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        event.preventDefault();
+        onBack();
+      }
+    };
+
+    window.addEventListener("keydown", handleKeyDown);
+
+    return () => {
+      window.removeEventListener("keydown", handleKeyDown);
+    };
+  }, [onBack]);
+
   return (
     <main className="game-shell">
       <header className="game-toolbar">
