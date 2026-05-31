@@ -1,0 +1,270 @@
+:root {
+  color: #172033;
+  background: #f6f7fb;
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button {
+  font: inherit;
+}
+
+.app-shell,
+.game-shell {
+  min-height: 100vh;
+  padding: 28px;
+}
+
+.top-bar,
+.game-toolbar,
+.section-heading {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.top-bar,
+.game-toolbar {
+  border-bottom: 1px solid #dce1ea;
+  padding-bottom: 22px;
+}
+
+.eyebrow {
+  color: #657089;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0;
+  margin: 0 0 6px;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  font-size: 30px;
+  line-height: 1.15;
+  margin-bottom: 0;
+}
+
+h2 {
+  font-size: 22px;
+  line-height: 1.2;
+  margin-bottom: 0;
+}
+
+h3 {
+  font-size: 18px;
+  line-height: 1.25;
+  margin-bottom: 8px;
+}
+
+.status-pill,
+.score-chip {
+  align-items: center;
+  background: #eef7f3;
+  border: 1px solid #bcd8cc;
+  border-radius: 999px;
+  color: #23624d;
+  display: inline-flex;
+  font-size: 13px;
+  font-weight: 700;
+  min-height: 34px;
+  padding: 0 14px;
+  white-space: nowrap;
+}
+
+.score-chip {
+  background: #f3f1ff;
+  border-color: #d7d1fa;
+  color: #51458f;
+  gap: 10px;
+}
+
+.score-chip span {
+  color: #6f668c;
+  font-weight: 600;
+}
+
+.content-band {
+  padding-top: 34px;
+}
+
+.muted {
+  color: #657089;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+  max-width: 420px;
+}
+
+.game-grid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 360px));
+  margin-top: 24px;
+}
+
+.game-card {
+  background: #ffffff;
+  border: 1px solid #dce1ea;
+  border-radius: 8px;
+  box-shadow: 0 14px 36px rgba(31, 42, 68, 0.06);
+  display: grid;
+  grid-template-columns: 116px minmax(0, 1fr);
+  min-height: 204px;
+  overflow: hidden;
+}
+
+.cover-tile {
+  align-items: center;
+  background:
+    linear-gradient(135deg, rgba(44, 123, 229, 0.18), rgba(29, 185, 150, 0.16)),
+    #edf2f8;
+  color: #26364f;
+  display: flex;
+  font-size: 24px;
+  font-weight: 800;
+  justify-content: center;
+}
+
+.game-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  justify-content: space-between;
+  padding: 18px;
+}
+
+.game-card p {
+  color: #657089;
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 0;
+}
+
+.meta-list {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 0;
+}
+
+.meta-list div {
+  border-top: 1px solid #eef1f6;
+  padding-top: 10px;
+}
+
+.meta-list dt {
+  color: #7c879d;
+  font-size: 12px;
+  margin-bottom: 3px;
+}
+
+.meta-list dd {
+  color: #172033;
+  font-size: 14px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.primary-button,
+.secondary-button {
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 700;
+  min-height: 38px;
+  padding: 0 16px;
+}
+
+.primary-button {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.primary-button:hover {
+  background: #1d4ed8;
+}
+
+.secondary-button {
+  background: #ffffff;
+  border: 1px solid #ccd4e2;
+  color: #26364f;
+}
+
+.secondary-button:hover {
+  border-color: #95a3ba;
+}
+
+.game-stage-wrap {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  min-height: calc(100vh - 120px);
+  padding-top: 26px;
+}
+
+.game-stage {
+  align-items: center;
+  background: #101828;
+  border-radius: 8px;
+  box-shadow: 0 24px 60px rgba(16, 24, 40, 0.18);
+  display: flex;
+  height: min(72vh, 720px);
+  justify-content: center;
+  max-height: 720px;
+  max-width: 960px;
+  overflow: hidden;
+  width: min(100%, 960px);
+}
+
+.game-stage canvas {
+  display: block;
+}
+
+@media (max-width: 720px) {
+  .app-shell,
+  .game-shell {
+    padding: 18px;
+  }
+
+  .top-bar,
+  .game-toolbar,
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .game-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .game-card {
+    grid-template-columns: 1fr;
+  }
+
+  .cover-tile {
+    min-height: 120px;
+  }
+}
